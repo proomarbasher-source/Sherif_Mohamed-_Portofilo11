@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherif Mohamed's_Protofilo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #5a5656, #000000);
+            --card-bg: #fff;
+            --text-color: #333;
+            --nav-bg: rgba(0,0,0,0.6);
+            --footer-bg: rgba(0,0,0,0.7);
+        }
+     
+        
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-color);
+            transition: 0.3s;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: rgb(85, 148, 156);
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .cv-btn {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #ffffff;
+            color: #000000;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .cv-btn:hover {
+            background: #1b5c4e;
+        }
+ 
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: var(--nav-bg);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #e70000;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        h2 {
+            color: #033d47;
+            margin-bottom: 15px;
+        }
+        .skills ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+        .skills li {
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+        body.dark .skills li {
+            background: #444;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        .project-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--footer-bg);
+            color: white;
+            margin-top: 30px;
+        }
+        .contact-icons a {
+            margin: 0 10px;
+            color: rgb(10, 54, 51);
+            font-size: 1.5rem;
+            transition: 0.3s;
+        }
+        .contact-icons a:hover {
+            color: #00f1e5;
+        }
+
+        
+  #omar {
+    border-radius: 15px;
+    border: 10px solid #ffffff;
+    width: 250px;  
+    height: 400px auto;
+  }
+  
+  body.dark {
+  --bg-gradient: linear-gradient(135deg, #ffffff, #ffffff, #ffffff);
+  --card-bg: #ccc6c6;
+  --text-color: #000000;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+
+   
+<header> 
+    
+    <h1>Sherif Mohamed's_Protofilo</h1>
+    <p>01018172785</p>
+    
+
+    <!-- عرض الصورة -->
+    <img id="omar" src="s.jfif" alt="Omar's Photo" width="250" height="250">
+</header>
+
+
+    <nav>
+        <a href="#about">About_Me</a>
+        <a href="#skills">My_skills</a>
+        <a href="#projects">My_works</a>
+        <a href="#contact">Contact_Me</a>
+       
+        <a herf="#dark"><i class="fa-solid fa-moon"></i></a>
+    </nav>
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>Media Buyer experienced in managing and optimizing Facebook and Google ad campaigns to maximize ROI and improve performance. Skilled in audience targeting, A/B testing, and data analysis to drive effective and scalable marketing results. </p>
+    </section>
+
+    <section id="skills" class="card skills">
+        <h2>My_skills</h2>
+        <ul>
+            <li><i class="fa-solid fa-bag-shopping"></i> Media_buyer</li>
+            <li><i class="fa-solid fa-database"></i> Data_analysis </li>
+            <li><i class="fa-brands fa-facebook"></i> optimizing Facebook and Google ad</li>
+            
+        </ul>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>My_works</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="14573c62-7a9c-48a0-955f-f3742ea4c51f.jfif" >
+                <h3>Project 1</h3>
+                <p>Sherif</p>
+            </div>
+            <div class="project-card">
+                <img src="w.jfif">
+                <h3>Project 2</h3>
+                <p>Sherif</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact_Me</h2>
+        <p>sherif55443322@gmail.com
+</p>
+        <div class="contact-icons">
+
+            <a href="https://www.facebook.com/share/1CW4KPSev2/"><i class="fa-brands fa-facebook"></i></a>
+
+            <a href="01018172785"><i class="fa-brands fa-whatsapp"></i></a>
+            
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>01018172785</p>
+        <p>© 2026 - Sherif Mohamed's_Protofilo</p>
+        
+        <p>Made by Omar</p>
+    </footer>
+
+    
+<script>
+const toggleDark = document.querySelector('.fa-moon');
+toggleDark.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+});
+</script>
+
+</body>
+</html>
